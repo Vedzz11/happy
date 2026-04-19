@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Khuuusshhuu ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ❤️ HOME PAGE -->
+<div id="home-page" class="page active">
+    <div class="glass-card">
+        <img src="assets/image.jpg" class="romantic-image">
+
+        <h1 class="main-heading">For Khuuusshhuu, With All My Love ❤️</h1>
+
+        <p class="subtitle">A small place on the internet made only for you…</p>
+
+        <div class="button-container">
+            <button id="things-btn" class="primary-btn">Things I Always Wanted To Say</button>
+            <button id="situation-btn" class="primary-btn">Our Story & Feelings</button>
+        </div>
+
+        <div class="sticker-container">
+            <div class="sticker">The day we spoke about love</div>
+            <div class="sticker">A memory I’ll never forget</div>
+        </div>
+    </div>
+</div>
+
+<!-- ❤️ THINGS PAGE -->
+<div id="things-page" class="page">
+    <div class="glass-card">
+        <button id="back-things" class="back-btn">← Back</button>
+
+        <div class="content-container">
+            <h2 class="page-title">Things I Always Wanted To Say</h2>
+
+            <p class="content-text">
+                Ananya,<br><br>
+
+                Feb 16 will always stay special in my heart. That was the day we opened up about our feelings.
+                Even if our time together was short, every moment meant the world to me.
+
+                I loved our small meetups, our talks, and even the silence when you were far away.
+                My overthinking, my care, my pushing — it all came from how deeply I loved you.
+
+                When I see you, my heart still races. I never knew what to say, but I always wanted to talk for hours.
+                I gave you space thinking it would help, but instead we slowly became distant.
+
+                If I ever hurt you, I’m truly sorry. Please don’t hate me.
+                Everything I did came from love.
+
+                — Yours, always.
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- ❤️ SITUATION PAGE -->
+<div id="situation-page" class="page">
+    <div class="glass-card">
+        <button id="back-situation" class="back-btn">← Back</button>
+
+        <div class="content-container">
+            <h2 class="page-title">Our Story & Feelings</h2>
+
+            <p class="content-text">
+                I want you to know the truth from my heart.
+
+                This was my first serious relationship. I didn’t know how to love properly,
+                but I tried to give you my best even when I was tired, stressed, or confused.
+
+                Sometimes I felt helpless seeing you worried or sad and not knowing how to make you smile.
+                I thought maybe giving space was the right thing, but it slowly built distance.
+
+                Breaking up was never easy for me. It hurt deeply.
+                I only did it because I felt we were hurting each other unknowingly.
+
+                Seeing you smile from far away still gives me peace and pain at the same time.
+                No matter what, the love I had for you was real and pure.
+
+                I wish you happiness, always.
+            </p>
+        </div>
+    </div>
+</div>
+
+<script>
+const pages = document.querySelectorAll(".page");
+
+function showPage(id){
+    pages.forEach(p => p.classList.remove("active"));
+    document.getElementById(id).classList.add("active");
+}
+
+document.getElementById("things-btn").onclick = () => showPage("things-page");
+document.getElementById("situation-btn").onclick = () => showPage("situation-page");
+document.getElementById("back-things").onclick = () => showPage("home-page");
+document.getElementById("back-situation").onclick = () => showPage("home-page");
+</script>
+
+</body>
+</html>

@@ -1,0 +1,129 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ✅ Full page scroll enabled */
+body{
+    font-family:'Poppins',sans-serif;
+    min-height:100vh;
+    overflow-y:auto;
+    background: linear-gradient(135deg,#ffd1dc,#e0bbff,#b5d3ff);
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    padding:40px 0;
+    animation:bgMove 15s ease infinite alternate;
+}
+
+@keyframes bgMove{
+    from{background-position:left;}
+    to{background-position:right;}
+}
+
+/* ✅ Pages now stack naturally and scroll */
+.page{
+    width:100%;
+    display:none;
+    justify-content:center;
+    align-items:flex-start;
+    padding:20px;
+}
+
+.page.active{
+    display:flex;
+}
+
+/* Card */
+.glass-card{
+    background:rgba(255,255,255,0.2);
+    backdrop-filter:blur(15px);
+    border-radius:20px;
+    padding:35px;
+    width:100%;
+    max-width:520px;
+    text-align:center;
+    color:#4a2c2a;
+    box-shadow:0 15px 40px rgba(0,0,0,0.15);
+}
+
+/* Image */
+.romantic-image{
+    width:100%;
+    max-width:260px;
+    border-radius:15px;
+    margin-bottom:20px;
+    transition:0.5s;
+}
+
+.romantic-image:hover{
+    transform:scale(1.05);
+}
+
+/* Headings */
+.main-heading{
+    font-family:'Playfair Display',serif;
+    font-size:30px;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    font-size:14px;
+    margin-bottom:25px;
+    opacity:0.8;
+}
+
+/* Buttons */
+.button-container{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    margin-bottom:20px;
+}
+
+.primary-btn, .back-btn{
+    padding:12px 20px;
+    border:none;
+    border-radius:30px;
+    background:white;
+    cursor:pointer;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.primary-btn:hover, .back-btn:hover{
+    transform:translateY(-3px);
+}
+
+/* Stickers */
+.sticker-container{
+    display:flex;
+    gap:10px;
+    justify-content:center;
+    margin-top:10px;
+}
+
+.sticker{
+    background:white;
+    padding:6px 14px;
+    border-radius:20px;
+    font-size:12px;
+}
+
+/* Titles */
+.page-title{
+    font-family:'Playfair Display',serif;
+    margin-bottom:20px;
+}
+
+/* ✅ Remove inner scroll — whole page scrolls */
+.content-container{
+    text-align:left;
+    padding-right:10px;
+}
+
+.content-text{
+    line-height:1.9;
+    font-size:15px;
+}
